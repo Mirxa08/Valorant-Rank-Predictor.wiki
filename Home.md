@@ -18,4 +18,8 @@ The Main Screen of Our Project
 
 # An Overview of Distribution
 ![image](https://github.com/Mirxa08/Valorant-Rank-Predictor/assets/110200970/7ea6d6a7-3944-4627-b33d-cca4409185a3)
+![image](https://github.com/Mirxa08/Valorant-Rank-Predictor/assets/110200970/048df562-9ea3-4bc9-8569-285edca417a4)
+
+
+You can get your rank predicted by the Score you obtained by the Model and comparing it's placement from Distribution Graph to The Main Graph To Predict which Rank Your Stats Puts you In
 
