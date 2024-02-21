@@ -1,4 +1,4 @@
-Welcome to the Valorant-Rank-Predictor wiki!
+# Welcome to the Valorant-Rank-Predictor wiki!
 
 It is R Project Based on Valorant Leaderboard Data 2021. By Using a Regression Model, This Project Predicts Your Rank Based on Your Stats. Some SCreenshots of the Project are attached
 
@@ -17,4 +17,5 @@ The Main Screen of Our Project
 ![image](https://github.com/Mirxa08/Valorant-Rank-Predictor/assets/110200970/f8b94f8d-8f5a-4d1e-85cc-8c9420f5569d)
 
 # An Overview of Distribution
+![image](https://github.com/Mirxa08/Valorant-Rank-Predictor/assets/110200970/7ea6d6a7-3944-4627-b33d-cca4409185a3)
 
